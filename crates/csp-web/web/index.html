@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Environment</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-title">Data Environment</span>
+    </div>
+
+    <div class="source-controls">
+      <button id="open-file-btn" class="btn btn-primary" type="button" title="Open a file from disk">Open File</button>
+      <input id="file-input" type="file" hidden />
+    </div>
+
+    <div class="view-controls">
+      <button id="add-panel-btn" class="btn" type="button" title="Add inspection panel">+ Panel</button>
+      <button id="help-btn" class="btn btn-icon" type="button" title="Keyboard shortcuts (?)">?</button>
+    </div>
+  </header>
+
+  <section class="statusbar">
+    <div class="status-left">
+      <span id="source-name" class="mono strong">No file open</span>
+    </div>
+    <div class="status-right">
+      <span id="error-banner" class="error-pill hidden"></span>
+    </div>
+  </section>
+
+  <main id="workspace" class="workspace"></main>
+
+  <!-- Drag & Drop Overlay -->
+  <div id="drop-overlay" class="drop-overlay hidden">
+    <div class="drop-box">Drop any file to inspect</div>
+  </div>
+
+  <!-- Help Modal -->
+  <div id="help-modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Keyboard Shortcuts</h3>
+        <button id="close-help-btn" class="btn btn-sm" type="button">Close</button>
+      </div>
+      <ul class="shortcut-list">
+        <li><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd> — Move selection in active panel</li>
+        <li><kbd>1</kbd>–<kbd>9</kbd> — Focus panel 1–9</li>
+        <li><kbd>Esc</kbd> — Clear selection or close modal</li>
+        <li><kbd>?</kbd> — Toggle this help panel</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+n,a
+
+
+
+Name,Category,Symbol,Note
+Café,Beverage,é,2-byte UTF-8 sequence
+
+
+
+
+Pi,Constant,π,Greek lowercase pi
+Euro,Currency,€,3-byte UTF-8 sequence
+Tokyo,City,日本語,Multi-byte CJK characters
+
+Alpha,ASCII,A,Single-byte ASCII 0x41
+Zero,Number,0,Digit zero 0x30
+
+EmptyCell,,Exists,Column 2 is present but empty
+
+ShortRow,Only 2 columns

@@ -1,0 +1,7 @@
+[package]
+name = "csp-formats-basic"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+csp-core = { path = "../csp-core" }
